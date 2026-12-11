@@ -1,0 +1,416 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #291943;
+    color: white;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ==========================================================================
+   CABECERA, LOGO Y NAVEGACIÓN GLOBAL
+   ========================================================================== */
+header {
+  background-color: rgb(161, 49, 222);
+  border-bottom: 2px solid rgb(226, 73, 73);
+  padding: 1rem 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.logo-icono {
+  padding: 0.3rem 0.6rem;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  background-color: rgb(255, 0, 0);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  padding: 0.5rem 0.9rem;
+  border-radius: 6px;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+nav a:hover {
+  background-color: white;
+  color: #000000;
+}
+
+nav a:active {
+  transform: scale(0.95);
+  background-color: blue;
+}
+
+nav a.activo {
+  border-bottom: 3px solid red;
+}
+
+/* ==========================================================================
+   CONTENEDOR PRINCIPAL Y BOTONES
+   ========================================================================== */
+main {
+  flex: 1;
+  width: 90%;
+  max-width: 1200px;
+  margin: 2rem auto;
+}
+
+h1, h2, h3 {
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+h1 span {
+  color: rgb(255, 0, 0);
+}
+
+.btn {
+  display: inline-block;
+  background-color:#a600ff ;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.7rem 1.4rem;
+  border-radius: 8px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #cc6eff;
+  box-shadow: 0 4px 15px rgba(124, 58, 237, 0.5);
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: translateY(1px) scale(0.98);
+  background-color: blue;
+}
+
+/* ==========================================================================
+   LANDING PAGE (HERO Y SECCIONES)
+   ========================================================================== */
+.hero {
+  background: rgba(143, 93, 224, 0.685);
+  padding: 3.5rem 2rem;
+  border-radius: 16px;
+  text-align: center;
+  margin-bottom: 2.5rem;
+  border: 1px solid rgb(240, 0, 0);
+}
+
+.hero p {
+  max-width: 650px;
+  margin: 0 auto 1.5rem auto;
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 1.1rem;
+}
+
+.resumen-grid {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.resumen-caja {
+  flex: 1 1 280px;
+  background-color: rgba(143, 93, 224, 0.685);
+  padding: 1.5rem;
+  border-radius: 12px;
+  border-left: 4px solid red;
+}
+
+.resumen-caja ul {
+  margin-left: 1.2rem;
+  margin-top: 0.8rem;
+  color:  rgba(255, 255, 255, 0.76);
+}
+
+/* ==========================================================================
+   TABLAS ESTILIZADAS (THEAD, TBODY, TFOOT Y FILAS ALTERNAS)
+   ========================================================================== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  background-color: rgba(143, 93, 224, 0.685);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+thead {
+  background-color:  rgb(161, 49, 222);
+  color: #ffffff;
+  text-align: left;
+}
+
+th, td {
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Separación visual de filas contiguas */
+tbody tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.154);
+}
+
+tfoot {
+  background-color: #131624;
+  font-weight: bold;
+  color: red;
+}
+
+/* ==========================================================================
+   PÁGINA DE CONTENIDO (TARJETAS FLEX RESPONSIVAS)
+   ========================================================================== */
+.catalogo-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.tarjeta {
+  background-color: rgb(161, 49, 222) ;
+  border-radius: 12px;
+  overflow: hidden;
+  flex: 1 1 260px; /* Si no cabe en una fila, baja automáticamente a la siguiente */
+  max-width: 340px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Transición al pasar el ratón por encima de cada tarjeta */
+.tarjeta:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* Estilo especial para los elementos destacados */
+.tarjeta.destacada {
+  border: 2px solid red;
+  box-shadow: 0 0 15px rgba(245, 158, 11, 0.25);
+}
+
+.etiqueta-destacada {
+  background-color: red;
+  color: #000000;
+  font-weight: 800;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  padding: 0.25rem 0.6rem;
+  text-align: center;
+}
+
+.tarjeta img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  display: block;
+}
+
+.tarjeta-cuerpo {
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  justify-content: space-between;
+}
+
+.tarjeta-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color:white;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.tarjeta-cuerpo p {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.76) ;
+  margin-bottom: 1rem;
+}
+
+.precio-y-accion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.precio {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: rgb(5, 214, 5);
+}
+
+/* ==========================================================================
+   PÁGINAS DE DETALLE Y MULTIMEDIA
+   ========================================================================== */
+
+.detalle-contenedor {
+  background-color:rgba(143, 93, 224, 0.685) ;
+  padding: 2rem;
+  border-radius: 14px;
+}
+
+.video-responsive {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  margin: 1.5rem 0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.video-responsive iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* ==========================================================================
+   FORMULARIO DE CONTACTO Y VALIDACIÓN VISUAL POR COLORES
+   ========================================================================== */
+.formulario-contacto {
+  background-color: rgba(143, 93, 224, 0.685);
+  padding: 2rem;
+  border-radius: 14px;
+  max-width: 650px;
+  margin: 0 auto;
+  border: 3px solid  #fca5a5; /* Estado general por defecto: incompleto/inválido */
+  transition: border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* El formulario completo cambia a verde cuando todos sus campos son válidos */
+.formulario-contacto:valid {
+  border-color:  #6ee7b7;
+  box-shadow: 0 0 20px rgba(16, 185, 129, 0.25);
+}
+
+.estado-general-form {
+  padding: 0.7rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  font-weight: bold;
+  text-align: center;
+  background-color: rgba(239, 68, 68, 0.15);
+  color: #fca5a5;
+}
+
+.formulario-contacto:valid .estado-general-form {
+  background-color: rgba(16, 185, 129, 0.15);
+  color: #6ee7b7;
+}
+
+.campo {
+  margin-bottom: 1.2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.campo label {
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+  padding: 0.75rem;
+  border-radius: 8px;
+  background-color: rgb(198, 141, 228);
+  color: white;
+  border: 2px solid rgba(255, 255, 255, 0.76);
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+/* Indicadores visuales de validación por campo */
+.campo input:invalid,
+.campo select:invalid,
+.campo textarea:invalid {
+  border-color:  #fca5a5;
+}
+
+.campo input:valid,
+.campo select:valid,
+.campo textarea:valid {
+  border-color: #6ee7b7 ;
+}
+
+.ayuda-regex {
+  font-size: 0.8rem;
+  color:rgba(255, 255, 255, 0.76) ;
+  margin-top: 0.3rem;
+}
+
+/* ==========================================================================
+   PIE DE PÁGINA Y BOTÓN VOLVER ARRIBA
+   ========================================================================== */
+footer {
+  background-color: rgba(143, 93, 224, 0.685);
+  text-align: center;
+  padding: 1.5rem 5%;
+  margin-top: 3rem;
+  border-top: 1px solid red;
+  color: rgba(255, 255, 255, 0.76) ;
+}
+
+.volver-arriba {
+  display: inline-block;
+  margin-top: 0.8rem;
+  color: red;
+  text-decoration: none;
+  font-weight: bold;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.volver-arriba:hover {
+  transform: translateY(-5px);
+  color: #ffffff;
+}

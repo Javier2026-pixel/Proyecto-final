@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/decoracion.css">
+    <title>GameFrikadas</title>
+</head>
+
+<body>
+    <header>
+        <a href="inicio.html" class="logo">
+            <span class="logo-icono">GF</span>
+            <span>GameFrikadas</span>
+        </a>
+        <nav>
+            <ul>
+                <li><a href="inicio.html" >Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="detalle-gta.html">Destacado: GTA VI</a></li>
+                <li><a href="detalle-godofwar.html">Destacado: GOD OF WAR RAGNAROK</a></li>
+                <li><a href="contacto.html" class="activo">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+    <h1 style="text-align: center;">Atención al Cliente <span>PixelVault</span></h1>
+    <p style="text-align: center; margin-bottom: 2rem;">¿Tienes dudas sobre un pedido o buscas un juego descatalogado? Rellena el formulario.</p>
+
+    <form action="#" method="get" class="formulario-contacto">
+      <div class="estado-general-form">
+        Estado del formulario: El borde se volverá verde cuando todos los campos cumplan el formato requerido.
+      </div>
+
+      
+      <div class="campo">
+        <label for="nombre">Nombre completo *</label>
+        <input type="text" id="nombre" name="nombre" required
+               pattern="^[A-Za-zÁÉÍÓÚáéíóúÑñ\s]{3,40}$"
+               placeholder="Ej. Carlos Mendoza">
+        <span class="ayuda-regex">Solo letras y espacios (entre 3 y 40 caracteres).</span>
+      </div>
+
+      
+      <div class="campo">
+        <label for="correo">Correo electrónico *</label>
+        <input type="email" id="correo" name="correo" required
+               pattern="^[a-zA-Z0-9]+@[a-zA-Z0-9]+\.[a-zA-Z]{2,}$"
+               placeholder="usuario@dominio.com">
+        <span class="ayuda-regex">Debe incluir @ y un dominio válido (ej. .com, .es).</span>
+      </div>
+
+      
+      <div class="campo">
+        <label for="telefono">Teléfono de contacto *</label>
+        <input type="tel" id="telefono" name="telefono" required
+               pattern="^[6789][0-9]{8}$"
+               placeholder="Ej. 612345678">
+        <span class="ayuda-regex">9 dígitos empezando por 6, 7, 8 o 9 (sin espacios).</span>
+      </div>
+
+      
+      <div class="campo">
+        <label for="pedido">Código de consulta / pedido *</label>
+        <input type="text" id="pedido" name="pedido" required
+               pattern="^GF-[0-9]{4}$"
+               placeholder="Ej. GF-2026">
+        <span class="ayuda-regex">Formato obligatorio: GF- seguido de 4 números (ej. GF-1042).</span>
+      </div>
+
+      
+      <div class="campo">
+        <label for="motivo">Motivo de la consulta *</label>
+        <select id="motivo" name="motivo" required>
+          <option value="">-- Selecciona una opción --</option>
+          <option value="stock">Consulta de stock / reserva</option>
+          <option value="pedido">Estado de mi pedido</option>
+          <option value="devolucion">Garantía y devoluciones</option>
+          <option value="otro">Otros temas</option>
+        </select>
+      </div>
+
+      
+      <div class="campo">
+        <label for="mensaje">Mensaje *</label>
+        <textarea id="mensaje" name="mensaje" rows="4" required minlength="10"
+                  placeholder="Describe tu consulta con al menos 10 caracteres..."></textarea>
+      </div>
+
+      <button type="submit" class="btn" style="width: 100%;">Enviar Consulta</button>
+    </form>
+  </main>
+</body>
