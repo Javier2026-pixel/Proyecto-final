@@ -6,7 +6,8 @@ fichas técnicas y enlaces a sus webs oficiales,
 comparar las distintas ediciones disponibles en tienda (Estándar, Deluxe y Coleccionista) 
 y contactar con el servicio de atención al cliente para resolver dudas sobre pedidos o disponibilidad de stock.
 
-Listado de elementos originales incluidos
+Listado de elementos originales incluidos.
+
 Validación visual global del formulario en CSS: el borde y el banner superior del formulario cambian automáticamente de rojo a verde mediante la pseudoclase :valid cuando todos los campos cumplen con el formato exigido, combinándose con indicadores de color individuales en cada campo.
 
 Cabecera fija (position: sticky) con logotipo personalizado: barra de navegación superior que permanece visible al hacer scroll, equipada con un logotipo propio y efectos interactivos diferenciados al pasar el ratón (:hover) y al pulsar (:active).
