@@ -16,9 +16,7 @@ body {
     min-height: 100vh;
 }
 
-/* ==========================================================================
-   CABECERA, LOGO Y NAVEGACIÓN GLOBAL
-   ========================================================================== */
+/* CABECERA, LOGO Y NAVEGACIÓN GLOBAL */
 header {
   background-color: rgb(161, 49, 222);
   border-bottom: 2px solid rgb(226, 73, 73);
@@ -81,9 +79,7 @@ nav a.activo {
   border-bottom: 3px solid red;
 }
 
-/* ==========================================================================
-   CONTENEDOR PRINCIPAL Y BOTONES
-   ========================================================================== */
+/* CONTENEDOR PRINCIPAL Y BOTONES */
 main {
   flex: 1;
   width: 90%;
@@ -124,9 +120,7 @@ h1 span {
   background-color: blue;
 }
 
-/* ==========================================================================
-   LANDING PAGE (HERO Y SECCIONES)
-   ========================================================================== */
+/* INDEX (HERO Y SECCIONES) */
 .hero {
   background: rgba(143, 93, 224, 0.685);
   padding: 3.5rem 2rem;
@@ -163,9 +157,7 @@ h1 span {
   color:  rgba(255, 255, 255, 0.76);
 }
 
-/* ==========================================================================
-   TABLAS ESTILIZADAS (THEAD, TBODY, TFOOT Y FILAS ALTERNAS)
-   ========================================================================== */
+/*  TABLAS ESTILIZADAS (THEAD, TBODY, TFOOT Y FILAS ALTERNAS)*/
 table {
   width: 100%;
   border-collapse: collapse;
@@ -197,9 +189,7 @@ tfoot {
   color: red;
 }
 
-/* ==========================================================================
-   PÁGINA DE CONTENIDO (TARJETAS FLEX RESPONSIVAS)
-   ========================================================================== */
+/* PÁGINA DE CONTENIDO (TARJETAS FLEX RESPONSIVAS) */
 .catalogo-grid {
   display: flex;
   flex-wrap: wrap;
@@ -284,9 +274,7 @@ tfoot {
   color: rgb(5, 214, 5);
 }
 
-/* ==========================================================================
-   PÁGINAS DE DETALLE Y MULTIMEDIA
-   ========================================================================== */
+/* PÁGINAS DE DETALLE Y MULTIMEDIA */
 
 .detalle-contenedor {
   background-color:rgba(143, 93, 224, 0.685) ;
@@ -312,9 +300,7 @@ tfoot {
   border: 0;
 }
 
-/* ==========================================================================
-   FORMULARIO DE CONTACTO Y VALIDACIÓN VISUAL POR COLORES
-   ========================================================================== */
+/* FORMULARIO DE CONTACTO Y VALIDACIÓN VISUAL POR COLORES */
 .formulario-contacto {
   background-color: rgba(143, 93, 224, 0.685);
   padding: 2rem;
@@ -330,6 +316,7 @@ tfoot {
   border-color:  #6ee7b7;
   box-shadow: 0 0 20px rgba(16, 185, 129, 0.25);
 }
+
 
 .estado-general-form {
   padding: 0.7rem;
@@ -389,9 +376,7 @@ tfoot {
   margin-top: 0.3rem;
 }
 
-/* ==========================================================================
-   PIE DE PÁGINA Y BOTÓN VOLVER ARRIBA
-   ========================================================================== */
+/* PIE DE PÁGINA Y BOTÓN VOLVER ARRIBA */
 footer {
   background-color: rgba(143, 93, 224, 0.685);
   text-align: center;
